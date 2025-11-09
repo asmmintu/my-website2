@@ -1,0 +1,234 @@
+/* header code start */
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: rgb(22, 255, 1);
+    text-align: center;
+}
+header .header{
+    padding: 30px 0px;
+}
+
+header .header h1{
+    font-size: 40px;
+}
+header .header img{
+    width: 100px;
+    height: auto;
+    border-radius: 50%;
+}
+nav{
+    background-color: rgb(16, 214, 13);
+    
+}
+nav div ul{
+    list-style: none;
+    display: flex;
+    position: relative;
+    justify-content: center;
+
+    
+}
+nav div ul>li{
+    border-left: 1px solid white;
+}
+
+nav div ul li{
+    padding: 20px 20px;
+    border-right: 1px solid white;
+    border-radius: 8px;
+    transition-delay: 0.2s;
+
+}
+nav div ul li p{
+    position: absolute;
+    font-size: 30px;
+    top: 62px;
+    width: 120px;
+    height: auto;
+    display: none;
+    border-radius: 8px;
+    color: rgb(30, 28, 28);
+    padding: 15px 0;
+    text-align: center;
+
+}
+.name:hover p{
+    display: block;
+    background-color: #41df56;
+    transition-delay: 0.5s;
+
+}
+nav div ul li:hover{
+    background-color: #00ff9d;
+}
+nav div ul li a{
+    text-decoration: none;
+      font-size: 20px;
+    color: white;
+
+}
+
+
+
+/* section code start  */
+
+
+section{
+    text-transform: capitalize;
+    text-align: center;
+}
+section .details{
+    font-size: 30px;
+    padding: 40px 0px;
+    position: relative;
+}
+section .details::after{
+    content: "";
+    width: 150px;
+    height: 4px;
+    background-color: rgb(255, 0, 0);
+    top: 75px;
+    left: 560px;
+    position: absolute;
+}
+section img{
+    width: 1262px;
+}
+section aside{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    width: 800px;
+    margin: auto;
+    gap: 20px;
+padding: 30px 0;
+}
+section aside .service{
+    font-size: 40px;
+    padding: 20px 0px;
+    background-color: rgb(205, 248, 208);
+    border-radius: 10px;
+}
+section aside .service:hover{
+    transition-delay: 0.1s;
+    background-color: chartreuse;
+}
+
+section article .communication{
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    width: 800px;
+    margin: auto;
+}
+section article>p{
+    position: relative;
+}
+section article>p::after{
+content: "";
+width: 150px;
+height: 4px;
+background-color: red;
+top: 75px;
+left: 560px;
+position: absolute;
+
+}
+section article .communication .contact{
+    padding: 20px 0px;
+
+}
+section article .communication .contact .woner:hover{
+    background-color: rgb(170, 255, 217);
+    transition-delay: 0.1s;
+   
+}
+
+section article>p{
+font-size: 30px;
+font-weight: bold;
+padding: 40px 0px;
+}
+
+section .head .main{
+    background-color: rgb(255, 255, 255);
+    transition-delay: 0.1s;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 20px 0px;
+}
+section .head .main .image{
+margin-right: 20px;
+padding-bottom: 20px;
+}
+section .head .main .text h3{
+padding: 15px 0px;
+font-size: 30px;
+}
+section .head .main:hover{
+    background-color: rgb(156, 185, 174);
+}
+section .head .main .image img{
+    width: 150px;
+    height: 100px;
+    border-radius: 50%;
+}
+section .head .main .text{
+    width:500px ;
+    height: auto;
+    margin-left: 20px;
+}
+section article{
+    background-color: rgb(219, 249, 249);
+
+}
+section .contact .woner h6{
+    font-size: 30px;
+
+}
+
+section .contact .woner img{
+    width: 200px;
+    height: auto;
+}
+
+
+
+section .contact .woner{
+    font-size: 25px;
+}
+section .contact{
+    font-size: 30px;
+}
+section .contact h6{
+    font-size: 30px;
+}
+section h2{
+    position: relative;
+    padding: 40px 0px;
+    font-size: 40px;
+    background-color: rgb(170, 249, 198);
+}
+
+  section h2::after {
+    content: "";
+    width: 100px;
+    height: 4px;
+    background-color: red;
+    top: 90px;
+    left: 585px;
+    position: absolute;
+}
+
+/* start the footer code */
+
+footer{
+    text-align: center;
+    padding: 40px 0px;
+    background-color: #6bed7c;
+}
+footer .footer h3{
+    font-size: 30px;
+}
